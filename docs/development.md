@@ -28,3 +28,10 @@ Pop-Location
 ## 首次公开整理
 
 发布副本只保留 Windows 桌面程序、建置入口、核心回归测试和说明。已移除无引用的旧渐变、背景特效、缓动及 CSV 导出辅助函数；现有主题、Excel 导出和回归仍保留。私有数据、备份、日志、旧构建和配对配置未纳入仓库。
+
+
+独立导出器使用同一套构建依赖，返回仓库根目录后可单独构建：
+
+    .\.venv\Scripts\python.exe -m PyInstaller --onefile --console --name TongxunNotes-Export export_notes.py
+
+接口说明和接入演示见 [接口手册](integrations.md)。

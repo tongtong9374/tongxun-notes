@@ -30,7 +30,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='潼讯便签2.0',
+    name='潼讯便签2.0.1',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

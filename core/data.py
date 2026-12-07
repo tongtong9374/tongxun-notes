@@ -16,7 +16,7 @@ import time
 import uuid
 
 APP_NAME = "潼讯便签2.0"
-APP_VERSION = "2.0.0"
+APP_VERSION = "2.0.1"
 _BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # 合并版数据目录 = 1.x 原目录(用户全部真实数据所在,经 junction 实体存
 # OneDrive\潼讯便签同步 自动云同步)。经典界面与 2.0 界面共用同一份数据。
